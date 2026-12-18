@@ -38,22 +38,22 @@ Total: **75,484** lines of code across **321** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 71,791 · **Forks**: 8,264 · **Open issues**: 1,786 · **Contributors**: 104
+- **Stars**: 71,784 · **Forks**: 8,261 · **Open issues**: 1,787 · **Contributors**: 104
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 227 · **Open PRs**: 35 · **Closed issues**: 1488 · **Open issues**: 298 · **Commits**: 2403
+- **Releases**: 32 · **Merged PRs**: 227 · **Open PRs**: 35 · **Closed issues**: 1489 · **Open issues**: 298 · **Commits**: 2403
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last180d | 2026-06-19 | 0 | 0 | 5 | 1 | 8 | 0 |
-| 360d | 2025-12-21 | 0 | 2 | 16 | 8 | 30 | 3 |
-| last720d | 2024-12-26 | 0 | 14 | 24 | 27 | 98 | 69 |
+| 30d | 2026-11-18 | 0 | 0 | 2 | 1 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 3 | 1 | 1 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 3 | 1 | 1 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 5 | 2 | 7 | 0 |
+| 360d | 2025-12-23 | 0 | 2 | 16 | 9 | 30 | 3 |
+| last720d | 2024-12-28 | 0 | 13 | 24 | 28 | 98 | 68 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for gpt_academic lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:39:18Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:34:15Z._
